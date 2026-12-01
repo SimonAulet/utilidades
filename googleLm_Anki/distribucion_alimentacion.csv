@@ -1,0 +1,25 @@
+¿Cuál es la fórmula para estimar el número mínimo $n$ de capacitores de desacople requeridos en un sistema digital?,$n = \frac{2L}{Z_t t_r}$
+"En la ecuación para el número de capacitores de desacople, ¿qué componentes integran la inductancia serie total $L$?",La inductancia parásita del capacitor y la inductancia de las líneas y vías del circuito impreso.
+¿Qué representa el término $Z_t$ en el diseño del sistema de distribución de energía?,La impedancia objetivo (target impedance).
+¿Cómo se calcula la impedancia objetivo $Z_t$ en función de la tensión y la corriente del sistema?,$Z_t = k \frac{dV}{dI}$
+"Al determinar $Z_t$, ¿qué representa la variable $dV$?",La máxima variación permitida en la tensión de alimentación.
+"En el cálculo de la impedancia objetivo, ¿qué representa la variable $dI$?",La corriente transitoria total del circuito.
+¿Por qué se suele utilizar un factor de corrección $k = 2$ al calcular la impedancia objetivo?,Porque la corriente $dI$ utilizada en la ecuación corresponde a la corriente total.
+¿Hasta qué límite de frecuencia se debe mantener el valor de la impedancia objetivo calculada?,Hasta la frecuencia determinada por $1 / (\pi t_r)$.
+¿Cuál es la fórmula para calcular el valor de la capacidad total necesaria $C_T$ dada una frecuencia mínima de interés $f$?,$C_T = (2\pi f Z_t)^{-1}$
+¿En qué consiste la estrategia de 'capacidad embebida' en el diseño de PCBs?,En aprovechar la capacidad distribuida existente entre los planos de alimentación y de tierra.
+¿Qué valor de capacidad entre planos se requiere como mínimo para implementar capacidad embebida a $50\text{ MHz}$?,Al menos $1000\text{ pF/in}^2$.
+"Con una separación típica entre capas de 5 a 10 mil, ¿qué proporción del valor de capacidad deseada es posible lograr usualmente?",Solo del orden de un décimo del valor de capacidad deseada.
+¿Cuál es el propósito de realizar cortes en el plano de alimentación para crear una 'isla de alimentación'?,Aislar sectores específicos del circuito para evitar que el ruido se propague por todo el plano de alimentación.
+¿Qué componente se utiliza para conectar una isla de alimentación al plano principal bloqueando el ruido de alta frecuencia?,Una perla de ferrita (ferrite bead).
+¿Qué regla fundamental debe seguirse respecto al retorno de corriente al realizar cortes en un plano de alimentación?,Las líneas de la capa adyacente no deben cruzar los cortes del plano.
+"Si disminuye el tiempo de subida $t_r$ de una señal digital, ¿cómo varía el número de capacitores de desacople necesarios?","El número de capacitores aumenta, ya que $n$ es inversamente proporcional a $t_r$."
+La impedancia objetivo $Z_t$ es _____ proporcional a la variación máxima de tensión permitida $dV$.,directamente
+¿A qué componente del capacitor se le suma la inductancia de las vías para obtener la $L$ utilizada en el cálculo de desacople?,A la inductancia parásita (serie) del capacitor.
+"Si la frecuencia mínima de interés $f$ aumenta, ¿cómo cambia el valor de la capacidad total necesaria $C_T$?",La capacidad total necesaria disminuye.
+Concepto: Isla de alimentación,Definición: Plano de alimentación aislado en la misma capa de señal para evitar interferencias entre sectores del PCB.
+¿Cuál es la consecuencia directa de que una línea de señal cruce un corte en su plano de referencia?,"Se interrumpe el camino de retorno de la corriente, generando problemas de integridad de señal y radiación."
+"En un sistema con $dV = 0.25\text{ V}$, $dI = 2.5\text{ A}$ y $k = 2$, ¿cuál es la impedancia objetivo $Z_t$?",$200\text{ m}\Omega$
+"Para una corriente transitoria de $2.5\text{ A}$ y un tiempo de subida de $2\text{ ns}$, si $Z_t = 200\text{ m}\Omega$ y $L = 10\text{ nH}$, ¿cuántos capacitores se requieren?",50 capacitores.
+¿Qué factor limita físicamente la capacidad embebida en los diseños de PCB estándar?,"La separación típica entre capas, que suele ser de 5 a 10 mil."
+La impedancia objetivo a baja frecuencia se determina en función de la variación de tensión y la _____.,corriente transitoria total

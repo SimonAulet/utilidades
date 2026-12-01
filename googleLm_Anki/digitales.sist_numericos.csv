@@ -1,0 +1,25 @@
+¿Cuál es el rango de valores representables por un número decimal de $N$ dígitos?,El rango abarca desde $0$ hasta $10^N - 1$.
+"En el sistema binario, ¿qué peso tiene cada columna en relación con la columna inmediatamente a su derecha?",Cada columna tiene exactamente el doble del peso de la columna anterior.
+¿Cómo se denomina técnicamente a un grupo de cuatro bits o media palabra?,Se denomina nibble.
+¿Cuántas posibilidades o valores distintos puede representar un byte ($8$ bits)?,Puede representar $2^8 = 256$ valores distintos.
+"Dentro de un grupo de bits, el bit situado en la columna de las unidades (peso $1$) se llama _____.",Least significant bit (lsb) o bit menos significativo.
+¿Qué término describe al bit que se transfiere a la columna vecina cuando la suma de un dígito excede la base del sistema?,Se denomina carry bit o bit de acarreo.
+¿Qué condición ocurre en un sistema digital cuando el resultado de una suma es demasiado grande para los bits disponibles?,Ocurre un overflow o desbordamiento.
+"En la representación de Sign/Magnitude, ¿qué indica un bit más significativo (msb) con valor $1$?",Indica que el número es negativo.
+¿Qué ambigüedad matemática presenta el sistema Sign/Magnitude respecto a la representación del número cero?,Presenta dos representaciones distintas para el mismo valor: $+0$ y $-0$.
+"En un sistema de complemento a dos de $N$ bits, ¿cuál es el peso asignado a la posición del bit más significativo?",Tiene un peso de $-2^{N-1}$.
+¿Cuál es el procedimiento para revertir el signo de un número en el sistema de complemento a dos?,Se deben invertir todos los bits y luego sumar $1$ al resultado.
+"En el sistema de complemento a dos, ¿qué valor decimal representa siempre una cadena de bits compuesta exclusivamente por unos ($11...11_2$)?",Representa el valor decimal $-1$.
+¿Cómo se denomina al valor más negativo en complemento a dos ($10...0_2$) que no posee una contraparte positiva?,Se denomina weird number o número extraño.
+Para aumentar el ancho de bits de un número con signo sin alterar su valor se utiliza el proceso de _____.,Sign extension o extensión de signo.
+¿Qué bit específico se debe copiar en las nuevas posiciones superiores durante una extensión de signo?,Se debe copiar el bit de signo original (el bit más significativo).
+¿Cuál es el rango de valores para un número de $N$ bits representado en complemento a dos?,"El rango es $[ -2^{N-1}, 2^{N-1} - 1 ]$."
+¿Bajo qué circunstancia es imposible que ocurra un overflow al sumar dos números en complemento a dos?,Es imposible cuando se suma un número positivo con uno negativo.
+¿Cuál es el valor decimal equivalente del número binario $10110_2$?,El valor decimal es $22$.
+¿Cuántos bits de un número binario corresponden directamente a un solo dígito en base hexadecimal?,Corresponden exactamente $4$ bits.
+"En una suma de complemento a dos, si dos operandos del mismo signo producen un resultado con signo opuesto, ha ocurrido un _____.",Overflow o desbordamiento.
+¿Qué valor decimal representa la letra $E$ en el sistema de numeración hexadecimal?,Representa el valor decimal $14$.
+"Para distinguir las potencias de dos de las de diez, ¿qué nombre recibe específicamente la unidad de $2^{10}$ bytes?",Se denomina kibibyte (KiB).
+"En un sistema de complemento a dos de $4$ bits, ¿qué valor decimal representa el número $1000_2$?",Representa el valor $-8$.
+"En aritmética binaria, ¿cuál es el resultado de sumar $1_2 + 1_2$?",El resultado es $0$ con un acarreo (carry) de $1$.
+¿Cómo se llama el tamaño de los datos que un microprocesador maneja como una unidad básica (típicamente $32$ o $64$ bits)?,Se denomina palabra o word.

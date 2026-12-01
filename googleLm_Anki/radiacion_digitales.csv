@@ -1,0 +1,64 @@
+¿Cómo se define la 'emisión' en el contexto de la compatibilidad electromagnética?,Es la capacidad de un producto para generar interferencias electromagnéticas que afecten el entorno.
+¿Qué es la 'susceptibilidad' de un dispositivo electrónico?,Es la capacidad de un dispositivo para responder a energía electromagnética no deseada o ruido.
+¿En qué consiste el 'Enfoque de Sistemas' en el diseño para EMC?,Consiste en considerar los problemas de EMC de forma anticipada desde el inicio del proceso de diseño.
+¿Qué sucede con el costo de las soluciones de EMC a medida que avanza el desarrollo de un producto?,El costo de las soluciones aumenta significativamente a medida que se pasa de diseño a producción.
+¿Cuál es la principal causa de radiación de modo diferencial en circuitos digitales?,La corriente que circula por los lazos formados por las pistas del circuito.
+"Para reducir la radiación de modo diferencial, ¿qué parámetro geométrico es el más crítico para minimizar?",El área del lazo de corriente.
+¿A partir de qué condición geométrica un lazo se considera 'pequeño' para el modelo de radiación?,Cuando su perímetro es menor a un cuarto de la longitud de onda ($\lambda/4$).
+"En campo lejano, ¿cómo varía la magnitud del campo eléctrico ($E$) de un lazo pequeño respecto a la frecuencia?",Es proporcional al cuadrado de la frecuencia ($f^2$).
+¿Cuál es el modelo físico utilizado para representar la radiación de modo diferencial?,Una antena de lazo pequeña.
+¿Qué dirección tiene la polarización del campo eléctrico en una radiación de modo diferencial de lazo?,Está polarizado en el plano que contiene al lazo.
+¿En qué ángulo ($\theta$) ocurre la radiación máxima de un lazo pequeño?,A $90^{\circ}$ respecto a la perpendicular del plano del lazo (en el plano del lazo).
+¿Cuál es la causa principal de la radiación de modo común?,Las caídas de tensión en los conductores generadas por elementos parásitos e impedancias de tierra no nulas.
+¿Qué elementos del sistema actúan como antenas eficientes para la radiación de modo común?,Los cables conectados al sistema.
+"En el modelo de radiación de modo común, ¿cómo varía el campo eléctrico ($E$) respecto a la frecuencia?",Es directamente proporcional a la frecuencia ($f$).
+¿Por qué los cables abiertos pueden radiar en modo común?,Porque utilizan las capacidades parásitas hacia el entorno para cerrar el circuito de corriente.
+¿Qué tipo de polarización predomina cuando los cables de un equipo cuelgan verticalmente?,Polarización vertical.
+¿Cuál es la relación de eficiencia típica entre la radiación de modo común (MC) y la de modo diferencial (MD)?,La radiación de modo común suele ser órdenes de magnitud más eficiente que la de modo diferencial.
+¿Qué efecto tiene sobre la radiación que un cable alcance un largo de $\lambda/4$?,El cable entra en resonancia y su eficiencia de radiación se incrementa máximamente.
+¿Qué técnica se utiliza para reducir la corriente de modo común sin afectar la señal diferencial deseada?,El uso de choques o filtros de modo común.
+¿Cuál es la función principal de un capacitor de desacople en un circuito digital?,Proveer una fuente de carga local durante los transitorios de conmutación para evitar que el ruido circule por la red de alimentación.
+"En compuertas CMOS, ¿por qué se produce un pulso de corriente durante la conmutación?",Porque existe un breve período donde ambos transistores (P y N) conducen simultáneamente.
+¿Cómo afecta el tiempo de subida ($t_r$) de una señal digital al espectro de frecuencias?,"A menor tiempo de subida, mayor es el contenido armónico de alta frecuencia."
+"En un gráfico de envolvente espectral, ¿a qué tasa decae la amplitud de los armónicos después de la frecuencia $f = 1/(\pi t_r)$?",Decae a una tasa de $40\text{ dB/década}$.
+¿Qué componente de diseño en una PCB reduce drásticamente el área de lazo al permitir que el retorno sea directamente bajo la pista?,Un plano de tierra o plano de masa continuo.
+¿Por qué un plano de tierra no cancela el 100% de la radiación de una pista?,"Debido a la separación física (dieléctrico) entre la pista y el plano, que genera campos marginales (fringing fields)."
+¿Qué fenómeno ocurre en una pista de retorno por plano cuando la frecuencia aumenta significativamente?,La corriente de retorno tiende a concentrarse directamente debajo de la pista de ida para minimizar la inductancia.
+¿Qué es el 'Ground Bounce' o rebote de masa?,Es el ruido de tensión generado en el plano de masa debido a transitorios de corriente ($di/dt$) circulando por la inductancia de la tierra.
+¿Qué indica la aparición de armónicos pares en el espectro de una señal que debería ser cuadrada al 50%?,Indica una asimetría en el ciclo de trabajo o la presencia de mecanismos de radiación adicionales.
+¿Cuál es el objetivo de usar una LISN (Line Impedance Stabilization Network) en las pruebas de emisiones conducidas?,Proveer una impedancia estandarizada y repetible para medir el ruido de modo común que el equipo conduce hacia la red.
+¿Cómo se puede reducir el acoplamiento inductivo entre dos conductores?,Aumentando la separación física entre ellos o trenzando los conductores.
+El acoplamiento capacitivo entre dos conductores es proporcional a la _____ entre ellos.,Capacidad mutua ($C_{12}$)
+¿Qué técnica de diseño de reloj dispersa la energía en el dominio de la frecuencia para bajar los picos de emisión?,El clock dithering o frecuencia modulada (spread spectrum).
+¿Por qué el 'downward spread' en el clock dithering es preferible en algunos sistemas?,"Porque evita exceder la frecuencia máxima de diseño, minimizando problemas de márgenes de tiempo."
+¿Qué sucede con la corriente de modo común en un cable blindado terminado correctamente en ambos extremos?,"La corriente de retorno circula por la cara interna del blindaje, cancelando el campo hacia el exterior."
+¿Qué ocurre si el blindaje de un cable no está conectado (terminado) a la caja del equipo?,La radiación emitida es prácticamente la misma que si el cable no tuviera blindaje.
+"En el contexto de PCB, ¿qué ventaja ofrece el uso de múltiples vías de tierra en paralelo?",Reduce la inductancia total de la conexión al ofrecer caminos de corriente alternativos.
+"¿Cuál es la unidad típica de medida de los límites de emisiones radiadas en las normativas (e.g., FCC)?",Microvoltios por metro ($\mu\text{V/m}$) o $\text{dB}\mu\text{V/m}$.
+Fórmula: Relación de corrientes $I_{dm}/I_{cm}$ para igual radiación.,$\frac{I_{dm}}{I_{cm}} = \frac{475 \times 10^3 l}{f A}$
+¿Qué parámetro define si un cable es 'eléctricamente largo'?,Su longitud física comparada con la longitud de onda ($\lambda$) de la señal que transporta.
+"En radiación de modo diferencial, ¿cuántos dB aumenta la emisión por octava al aumentar la frecuencia?",Aumenta $12\text{ dB}$ por octava (debido a la dependencia con $f^2$).
+¿Qué es la 'rectificación de audio' en circuitos de baja frecuencia?,Es la demodulación de señales de RF por parte de circuitos analógicos que genera offsets de tensión no deseados.
+¿Qué método se recomienda para reducir la inductancia de una pista de tierra?,Mantener los conductores lo más cortos posible (la inductancia depende fuertemente de la longitud).
+¿Por qué aumentar el ancho de una pista no es el método más eficiente para bajar su inductancia?,"Porque la inductancia es inversamente proporcional al logaritmo del ancho, lo que ofrece mejoras marginales."
+"En una señal trapezoidal, la envolvente de los armónicos cae a $20\text{ dB/década}$ hasta la frecuencia _____.",$f = 1/(\pi t_r)$
+¿Qué papel juega el plano de tierra en la duplicación de la emisión medida en pruebas de EMC?,"El plano de tierra genera reflexiones que pueden sumar constructivamente, llegando a duplicar el campo medido."
+¿Cómo se puede modelar una corriente de modo común físicamente?,Como una corriente que fluye en la misma dirección por todos los conductores de un cable y retorna por tierra.
+¿Qué técnica mecánica ayuda a que el blindaje de un cable sea efectivo a altas frecuencias?,Una conexión de $360^{\circ}$ entre el blindaje y la caja (enclosure).
+¿Por qué la radiación de modo común es un problema crítico en bajas frecuencias comparada con la de modo diferencial?,"Porque su intensidad de campo eléctrico crece linealmente con la frecuencia, mientras que la diferencial crece con el cuadrado."
+"En el análisis de la PCB D, ¿qué causaba los sub-armónicos de $12\text{ MHz}$?",Fugas de la frecuencia fundamental interna del cristal del oscilador acopladas a la masa ruidosa.
+"Para una distancia de $3\text{ m}$, ¿cuál es la fórmula simplificada del campo de modo diferencial?",$E = 263 \times 10^{-16} (f^2 A I_{dm})$ (con unidades en el sistema internacional).
+¿Qué sucede con la corriente de modo común si se añade una ferrita a un cable?,Se añade una impedancia en serie que reduce la magnitud de la corriente de ruido circulante.
+¿Cuál es la principal desventaja de solucionar problemas de EMC en la 'Fase de Prueba' en lugar de la 'Fase de Diseño'?,La reducción de técnicas disponibles y el alto costo de implementación de componentes adicionales.
+¿Qué es la 'inmunidad' en términos de EMC?,El entorno electromagnético en el cual un circuito opera correctamente sin degradación.
+Concepto: Modo Diferencial.,Causa: Corrientes de señal circulando en sentidos opuestos por un lazo de ida y retorno.
+Concepto: Modo Común.,Causa: Corrientes de ruido circulando en el mismo sentido por los conductores y retornando por tierra.
+Un lazo de corriente con área de $10\text{ cm}^2$ irradia _____ que un lazo de $5\text{ cm}^2$ a la misma frecuencia.,El doble ($6\text{ dB}$ más).
+¿Qué componente se utiliza para desviar el ruido de modo común hacia una 'tierra limpia' (la caja)?,Capacitores de derivación (Y-capacitors).
+¿A qué se debe el acoplamiento capacitivo entre cables?,A la interacción de los campos eléctricos generados por diferencias de potencial.
+¿A qué se debe el acoplamiento inductivo entre cables?,A la interacción de los campos magnéticos generados por la circulación de corriente.
+¿Qué efecto tiene el uso de un plano de retorno cercano sobre la inductancia de una pista?,Reduce drásticamente la inductancia al minimizar el área del lazo.
+"En radiación diferencial, si el perímetro del lazo es $L = \lambda/2$, ¿por qué falla el modelo de lazo pequeño?",Porque la corriente ya no es constante ni está en fase a lo largo de todo el lazo.
+La radiación de modo común es inversamente proporcional a la _____ de observación.,Distancia ($r$)
+¿Qué sucede con la emisión de un cable cuando su longitud supera $\lambda/4$?,La emisión deja de incrementarse linealmente con la longitud debido a cancelaciones por desfase.
+¿Cuál es la principal fuente de ruido interna en circuitos digitales CMOS?,Las corrientes transitorias generadas por la conmutación de las compuertas.

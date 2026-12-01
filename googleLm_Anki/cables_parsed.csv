@@ -1,0 +1,25 @@
+¿Por qué los cables se consideran una parte crítica en el diseño de compatibilidad electromagnética?;Porque actúan como antenas eficientes que facilitan la recepción y emisión de ruido.
+"En el contexto de cableado, ¿qué fenómeno físico produce el acoplamiento capacitivo entre conductores?";La interacción a través de campos eléctricos.
+¿Qué campo físico es el responsable del acoplamiento inductivo entre cables adyacentes?;El campo magnético.
+"Para que un blindaje (shield) sea efectivo contra campos eléctricos, ¿cómo debe conectarse a tierra?";Debe estar conectado a una referencia de potencial (tierra) para drenar las corrientes inducidas.
+"En un sistema de dos conductores, ¿qué representa el parámetro \(C_{12}\)?";La capacidad parásita mutua entre el conductor 1 y el conductor 2.
+"Bajo la condición de resistencia de carga \(R\) pequeña, ¿cuál es la fórmula del ruido por acoplamiento capacitivo con blindaje a tierra?";\(V_N \approx j\omega C_{12} R V_1\)
+"Para mantener la efectividad de un blindaje en altas frecuencias, se recomienda conectarlo a tierra al menos cada _____.";\(\lambda/20\)
+¿Cuál es la fórmula para calcular la tensión de ruido inducida por acoplamiento inductivo?;\(V_N = j\omega M I_1\)
+¿Qué efecto tiene sobre el acoplamiento magnético un blindaje que está conectado a tierra en un solo extremo?;"No tiene ningún efecto, ya que no permite la circulación de una corriente que cancele el campo."
+¿De qué manera el trenzado de conductores (twisted pair) reduce el acoplamiento magnético?;Provoca que los campos magnéticos en cada lazo se cancelen entre sí.
+Mencione dos formas de reducir el área de lazo (\(A\)) para minimizar la susceptibilidad magnética.;Colocar los conductores cerca del plano de tierra o trenzarlos.
+"En la fórmula de acoplamiento magnético, ¿qué representa el término \(\cos(\theta)\)?";La orientación relativa entre el campo magnético y el área del circuito receptor.
+"¿Cómo afecta el aumento de la frecuencia (\(\omega\)) al ruido acoplado, tanto capacitiva como inductivamente?";El ruido aumenta proporcionalmente con la frecuencia.
+¿Cuál es la configuración de cable plano (ribbon cable) que ofrece el menor nivel de diafonía (crosstalk)?;La configuración de tierras alternadas (tierra-señal-tierra-señal).
+Concepto: Diafonía (Crosstalk);Definición: Acoplamiento electromagnético no deseado entre dos cables o trazas cercanos dentro de un mismo sistema.
+¿Qué tipo de corriente en un cable es la principal responsable de la radiación hacia el exterior?;La corriente de modo común.
+"Para reducir la corriente de modo común en un cable sin usar blindaje, se suele instalar un componente llamado _____.";Choque de modo común (o ferrita).
+"Si un conductor con una señal de bajo nivel se mueve dentro de un campo magnético estático, se induce un _____.";Voltaje de ruido (debido al movimiento del conductor).
+¿Cuál es la forma más efectiva de conectar un blindaje de cable al chasis de un equipo para evitar emisiones de RF?;Mediante una conexión de \(360^{\circ}\) que evite el uso de 'pigtails' (coletas).
+"En cables triaxiales, ¿qué ventaja ofrece terminar los dos blindajes en extremos opuestos?";Evita lazos de tierra en baja frecuencia pero cierra el lazo por capacidad en alta frecuencia.
+¿Por qué es insuficiente conectar el blindaje de un cable a la 'tierra de señal' en lugar del chasis metálico?;Porque las corrientes de RF inducidas entrarían directamente al circuito en lugar de drenarse por la carcasa.
+"En un par de cables planos (ribbon cable), ¿qué problema presenta compartir un solo conductor de retorno para muchas señales?";Se incrementa el acoplamiento por impedancia común y la diafonía.
+La corriente de ruido inyectada por un campo eléctrico en un conductor sin blindaje se define como \(I_N = \) _____.;\(j\omega C_{12} V_1\)
+"Para que un blindaje sea efectivo contra campos magnéticos, debe ser capaz de generar una _____ que se oponga al campo externo.";Contracorriente (o corriente de blindaje).
+¿Qué parámetro del cable determina la tensión de ruido inducida cuando circula una corriente de retorno por el blindaje?;La impedancia de transferencia del blindaje.

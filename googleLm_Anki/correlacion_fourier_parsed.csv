@@ -1,0 +1,12 @@
+¿Cuál es la relación matemática entre la correlación cruzada \(\phi_{xy}(t)\) y la operación de convolución?;\(\phi_{xy}(t) = x(t) * y(-t)\)
+Propiedad de simetría temporal: ¿A qué es igual \(\phi_{xy}(t)\) en términos de \(\phi_{yx}\)?;\(\phi_{xy}(t) = \phi_{yx}(-t)\)
+"Para señales reales, ¿cuál es la expresión de la transformada de Fourier de la correlación cruzada \(\Phi_{xy}(\omega)\)?";\(\Phi_{xy}(\omega) = X(\omega)Y(-\omega) = X(\omega)Y^*(\omega)\)
+Definición: ¿Qué representa la transformada de Fourier de la función de autocorrelación \(\phi_{xx}(t)\)?;"Representa la Densidad Espectral de Energía (ESD), denotada como \(\Phi_{xx}(\omega) = |X(\omega)|^2\)."
+¿Qué valores puede tomar la Densidad Espectral de Energía \(\Phi_{xx}(\omega)\) para cualquier frecuencia \(\omega\)?;"Es siempre real y no negativa, es decir, \(\Phi_{xx}(\omega) \ge 0\)."
+¿Cómo se relacionan las densidades espectrales de energía de la entrada y la salida en un sistema SLIT?;\(\Phi_{yy}(\omega) = |H(\omega)|^2 \Phi_{xx}(\omega)\)
+"En el proceso de factorización de \(|H(\omega)|^2\), ¿qué criterio se usa para seleccionar los polos y ceros de una \(h(t)\) causal y estable?";Se deben seleccionar únicamente los polos y ceros que se encuentran en el semiplano izquierdo del plano complejo \(s\).
+¿Cuál es la propiedad de paridad de la función de autocorrelación \(\phi_{xx}(t)\) para señales reales?;"Es una función par, por lo que \(\phi_{xx}(t) = \phi_{xx}(-t)\)."
+"¿Qué información física proporciona el valor de la autocorrelación en el origen, \(\phi_{xx}(0)\)?";Representa la energía total de la señal \(x(t)\).
+"Si \(y(t) = x(t + T)\), ¿cómo se expresa la correlación cruzada \(\phi_{xy}(t)\) en función de la autocorrelación \(\phi_{xx}(t)\)?";\(\phi_{xy}(t) = \phi_{xx}(t + T)\)
+¿Por qué la Densidad Espectral de Energía \(\Phi_{xx}(\omega)\) no contiene información sobre la fase de la señal \(x(t)\)?;"Porque depende del módulo al cuadrado \(|X(\omega)|^2\), lo que elimina el componente de fase original."
+¿Cómo se puede implementar la correlación de una señal \(x(t)\) con \(y(t)\) usando un sistema lineal?;Pasando \(x(t)\) por un sistema cuya respuesta al impulso sea \(h(t) = y(-t)\).

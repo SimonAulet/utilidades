@@ -1,0 +1,20 @@
+¿Cómo se define el valor del impulso unitario \(\delta(t)\) para todo \(t \ne 0\)?;\(\delta(t) = 0\) para todo \(t \ne 0\).
+"¿Cuál es el valor del área total, también llamada fuerza o peso, del impulso unitario \(\delta(t)\)?";\(\int_{-\infty}^{\infty} \delta(t) dt = 1\).
+¿Qué valor resulta de la integral de muestreo (sifting) \(\int_{-\infty}^{\infty} g(t) \delta(t - t_0) dt\)?;\(g(t_0)\).
+"Según la propiedad de equivalencia, ¿a qué es igual el producto \(g(t) \delta(t - t_0)\)?";\(g(t_0) \delta(t - t_0)\).
+¿Cómo se define el impulso unitario \(\delta(t)\) en términos de la función escalón unitario \(u(t)\)?;\(\delta(t) = \frac{d}{dt} u(t)\) (derivada generalizada).
+¿Cuál es la expresión del escalón unitario \(u(t)\) como una integral de la función impulso?;\(u(t) = \int_{-\infty}^{t} \delta(\tau) d\tau\).
+"De acuerdo con la propiedad de escalamiento, ¿a qué es equivalente la expresión \(\delta(at)\)?";\[\frac{1}{|a|} \delta(t)\].
+¿Qué valor exacto toma el impulso unitario en tiempo discreto \(\delta[n]\) en el instante \(n = 0\)?;El valor es \(1\).
+¿Qué operación en tiempo discreto relaciona al impulso \(\delta[n]\) como resultado de procesar el escalón \(u[n]\)?;La primera diferencia hacia atrás: \(\delta[n] = u[n] - u[n-1]\).
+¿Cómo se obtiene el escalón unitario discreto \(u[n]\) a partir del impulso \(\delta[n]\)?;\(u[n] = \sum_{m=-\infty}^{n} \delta[m]\) (suma acumulada o running sum).
+"Según Roberts, ¿qué característica de una función de pulso \(\Delta(t)\) es fundamental para que su límite sea un impulso cuando el ancho tiende a cero?";"Su área debe ser constante e igual a uno, independientemente de su forma."
+"¿Cuál es el efecto de integrar el producto de una función \(g(t)\) con el doblete unitario \(u_1(t)\) en el intervalo \((-\infty, \infty)\)?";El resultado es \(-g'(0)\).
+¿Qué propiedad de simetría posee el impulso unitario \(\delta(t)\)?;"Simetría par, definida por \(\delta(t) = \delta(-t)\)."
+¿Cuál es el resultado de la convolución de una señal arbitraria \(x(t)\) con el impulso unitario \(\delta(t)\)?;\(x(t)\) (el impulso es la identidad de la convolución).
+¿A qué es equivalente la expresión del impulso con escalamiento y desplazamiento \(\delta(a(t - t_0))\)?;\(\frac{1}{|a|} \delta(t - t_0)\).
+¿Cómo se define operativamente el impulso unitario \(\delta(t)\) según el texto de Oppenheim?;A través de la propiedad \(x(t) = x(t) * \delta(t)\) para cualquier señal \(x(t)\).
+¿Qué sucede con la altura y el ancho de un pulso rectangular de área unitaria en el límite cuando se convierte en un impulso \(\delta(t)\)?;El ancho tiende a cero y la altura tiende a infinito.
+¿Por qué el impulso discreto \(\delta[n]\) no posee una propiedad de escalamiento de tiempo idéntica a la del impulso continuo?;Porque \(\delta[an] = \delta[n]\) para cualquier entero \(a \ne 0\).
+¿Cuál es el resultado de la convolución de una señal \(x(t)\) con un impulso desplazado \(\delta(t - t_0)\)?;\(x(t - t_0)\).
+¿Qué nombre recibe el área bajo la curva de un impulso en el análisis de señales y sistemas?;Fuerza (strength) o peso (weight) del impulso.

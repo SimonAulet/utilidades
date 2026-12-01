@@ -1,0 +1,25 @@
+¿Por qué una compuerta lógica digital que consume pocos mA puede ser una fuente importante de ruido?;Debido a su elevada velocidad de conmutación.
+¿Cuál es la fórmula que representa la tensión generada por la inductancia de los conductores en circuitos digitales?;\(V = L \frac{di}{dt}\)
+"En comparación con los circuitos digitales, ¿cuál es la principal causa de interferencia en los circuitos analógicos?";Las fuentes de ruido externas.
+¿Cuáles son las dos principales fuentes de ruido que afectan a los circuitos digitales?;El ruido en la tierra y en la distribución de alimentación.
+Mencione las cuatro causas fundamentales del ruido interno en sistemas digitales según la Clase 6.;"Ruido en la tierra, ruido en la alimentación, reflexiones en líneas de transmisión y acoplamiento entre líneas."
+¿Cuál es la mejor estrategia para reducir el ruido generado en la conexión de tierra?;Reducir su inductancia.
+¿Qué fenómeno físico forma el camino de descarga de la capacidad parásita en la salida de una compuerta digital?;Un circuito resonante serie de alto \(Q\).
+¿Por qué las oscilaciones en compuertas TTL ocurren mayormente en las transiciones negativas?;Porque poseen un resistor interno en serie con la alimentación.
+¿Qué sucede en una compuerta CMOS durante la conmutación que genera pulsos de corriente de hasta \(100\text{ mA}\)?;Existe un breve periodo donde ambos transistores conducen simultáneamente.
+¿Cuál es la función de los capacitores de desacople respecto a la corriente transitoria de conmutación?;Actuar como una fuente de carga cercana para evitar que la corriente circule por todo el sistema de alimentación.
+¿Qué dos condiciones son necesarias para minimizar el ruido generado por fuentes internas en un diseño?;Un sistema de tierra de baja inductancia y capacitores de desacople cerca del circuito integrado.
+"A medida que aumenta la frecuencia, ¿qué cambio debe realizarse en la malla de tierra para mantener baja la impedancia?";"Reducir la separación de la malla hasta convertirla, idealmente, en un plano sólido."
+¿Por dónde circula la corriente de retorno en una línea de microtira a altas frecuencias?;"Por el plano de referencia, concentrándose directamente debajo del conductor de señal."
+¿A partir de qué rango de frecuencia se considera que la reactancia inductiva predomina sobre la resistencia en un plano de tierra?;Por encima de algunos cientos de kHz.
+"En una configuración de tipo stripline, ¿qué proporción de la corriente de retorno total transporta cada uno de los dos planos de tierra?";Cada plano transporta la mitad de la corriente total.
+¿Por qué la configuración stripline produce considerablemente menos radiación que la microstrip?;"Porque las corrientes en los dos lazos fluyen en direcciones opuestas, tendiendo a cancelarse."
+¿Cómo se define la separación crítica (\(h_c\)) en un plano de tierra?;Es la separación para la cual la reactancia inductiva es igual a la resistencia del plano de tierra.
+¿Qué sucede con la impedancia de un conductor de tierra si su longitud coincide con múltiplos impares de \(\lambda/4\)?;La impedancia se vuelve muy alta y el conductor actúa como una antena radiante.
+"Para minimizar la radiación y captación de ruido, ¿cuál es el límite de longitud recomendado para los cables de tierra?";Deben mantenerse siempre más cortos que un veinteavo (\(1/20\)) de la longitud de onda.
+¿Cómo afecta el aumento de la distancia entre la pista de señal y el plano de retorno a la inductancia de este último?;La inductancia del plano de retorno aumenta.
+"En baja frecuencia, ¿cuál es el factor que determina el camino de la corriente de retorno en un plano de tierra?";La resistencia (la corriente busca el camino de menor resistencia).
+"En alta frecuencia, ¿cuál es el factor que determina el camino de la corriente de retorno en un plano de tierra?";La inductancia (la corriente busca el camino de menor inductancia).
+¿Qué efecto tiene sobre el área de lazo el hecho de que la corriente de retorno fluya justo debajo de la pista de señal?;Reduce el área del lazo al mínimo posible (el espesor del dieléctrico).
+¿Cuál es la principal ventaja de utilizar circuitos balanceados en la entrada de amplificadores?;Aumentan la inmunidad al ruido al discriminar entre señales de modo común y diferencial.
+¿Qué dispositivo se recomienda para eliminar el vínculo galvánico entre tierras en señales digitales?;Aisladores u optoacopladores.

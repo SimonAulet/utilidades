@@ -1,0 +1,55 @@
+¿Cuál es la corriente máxima admisible en el origen de la instalación para la aplicación de la Sección 770?;\(63\text{ A}\)
+La Sección 770 se aplica a viviendas unifamiliares con una corriente de cortocircuito máxima presunta de hasta _____;\(10\text{ kA}\)
+¿Qué clasificación de las personas (BA) se establece para el dominio de aplicación de la Sección 770?;BA2
+¿Qué condición de evacuación (BD) debe cumplir un inmueble para estar bajo el dominio de la Sección 770?;BD1
+"Si una vivienda unifamiliar tiene una corriente en el origen superior a \(63\text{ A}\), ¿qué sección de la reglamentación debe aplicarse?";Sección 771
+¿Qué tipo de viviendas comprende específicamente la Sección 770?;Viviendas unifamiliares
+¿Qué documentos mínimos debe incluir un proyecto eléctrico según la cláusula 770.2.1?;Planos y memoria técnica
+¿Quién debe firmar el proyecto de una instalación eléctrica?;Un profesional matriculado o registrado con incumbencias específicas
+¿Cuál es el objetivo primordial de dividir la Sección 771 y crear la Sección 770?;Lograr una mayor seguridad y simplificar la aplicación para viviendas
+¿Ante qué organismo debe el Instalador solicitar la fiscalización de la elección de materiales?;Autoridad de Aplicación u Organismo de Control
+"¿En cuántos momentos, como mínimo, se debe realizar la fiscalización durante la ejecución de la instalación?";Dos momentos
+¿Qué normas deben cumplir los materiales y componentes empleados según la verificación de conformidad?;Normas IRAM o IEC
+Concepto: Esquema TT;Esquema de conexión a tierra donde el neutro y las masas de la instalación tienen puestas a tierra independientes
+¿Cuál es el esquema de conexión a tierra (ECT) exigido por la Sección 770?;Esquema TT
+¿Quién es responsable de conectar la toma de tierra de servicio (punto neutro) en el esquema TT?;El proveedor de la energía eléctrica
+¿Cómo se denomina el conductor que conecta las masas eléctricas a la toma de tierra de protección?;Conductor de protección (PE)
+¿Cuál es el valor máximo permitido para la resistencia de puesta a tierra de protección en la Sección 770?;\(40\text{ }\Omega\)
+¿Es posible utilizar electrodos múltiples interconectados para la puesta a tierra en una vivienda?;"Sí, siempre que estén vinculados por un conductor desnudo enterrado"
+¿Cuál es la frecuencia nominal de la corriente alterna en las instalaciones bajo la Sección 770?;\(50\text{ Hz}\)
+¿Qué tolerancia de frecuencia se permite para la alimentación de corriente alterna?;\(\pm 1\text{ Hz}\)
+¿Cuál es la tensión nominal entre un conductor de línea (fase) y el neutro?;\(220\text{ Vca}\)
+¿Cuál es la tensión nominal entre dos conductores de línea (fase-fase)?;\(380\text{ Vca}\)
+"En el contexto de la alimentación, ¿qué significan las siglas L1, L2, L3?";Conductores de línea o fase
+Definición: \(I_{mo}\);Valor de corriente nominal o asignada del dispositivo de protección en la cabecera del tablero principal
+¿Qué debe verificarse respecto a la conexión del conductor de protección en los tomacorrientes?;Su existencia en todos los bornes de puesta a tierra de los tomacorrientes
+"Según el Anexo 770-A, ¿qué dato permite individualizar la magnitud del proyecto eléctrico?";Demanda de potencia y grado de electrificación
+¿Qué característica de las canalizaciones debe verificarse durante la inspección de conformidad?;Sus dimensiones y las características de sus materiales
+¿Qué conductores deben ser verificados en cuanto a su sección según la cláusula 770.19.3.2?;"Conductores de línea, neutro y de protección (PE)"
+"En el esquema TT, ¿cómo deben ser eléctricamente las tomas de tierra de servicio y de protección?";Independientes entre sí
+¿Qué debe figurar obligatoriamente en la síntesis del proyecto respecto a la ubicación de las bocas?;Su distribución ambiental
+La Sección 770 es una parte de la reglamentación _____ de la Asociación Electrotécnica Argentina.;AEA 90364
+"¿Qué resoluciones oficiales deben cumplirse para los materiales, además de las normas IRAM/IEC?";La certificación de conformidad de fabricación y marca de seguridad
+"Para viviendas con condiciones de evacuación BD2, BD3 o BD4, ¿qué sección de la reglamentación se debe aplicar?";Sección 771
+¿Qué elemento del sistema de puesta a tierra se debe verificar para asegurar un correcto conexionado?;El electrodo o jabalina y la barra principal de tierra
+¿Qué aspectos de los aparatos de maniobra y protección deben verificarse contra el proyecto?;Sus características asignadas o nominales y sus regulaciones
+"En el esquema TT, el lazo de falla incluye la toma de tierra del _____ y la del _____.";Usuario (protección); Transformador (servicio)
+¿Cuál es el límite máximo de corriente presunta de cortocircuito en el suministro para usar la guía del Anexo 770-A?;\(10\text{ kA}\)
+¿Qué significa la sigla PE en el contexto de conductores eléctricos?;Protective Earth (Tierra de protección)
+¿Bajo qué condiciones de clasificación de personas BA se debe recurrir a la Sección 771 en lugar de la 770?;"BA3, BA4 y BA5"
+¿A partir de qué fecha entró en vigencia la edición 2017 de la Reglamentación AEA 90364-7-770?;01 de septiembre de 2017
+¿Qué factor ambiental se ha agregado como fin de la reglamentación además de la seguridad?;Preservación del medio ambiente y utilización eficiente de la energía
+¿Qué debe contener el proyecto eléctrico además de los planos?;Memoria técnica
+"¿Qué indica el término ""unitarios"" en el contexto de oficinas y locales bajo la Sección 771?";Que la sección trata destinos individuales o por unidad
+¿Qué documento es el usuario responsable de verificar en www.aea.org.ar?;"Vigencia, aclaraciones, adendas y corrigendas"
+¿Cuál es la función del Director de Obra respecto a la instalación eléctrica?;Solicitar la fiscalización de la elección e instalación de materiales
+"En el esquema TT, el punto del sistema de alimentación que suele conectarse a tierra es el _____.";Punto neutro
+¿Qué elemento conecta físicamente múltiples electrodos de tierra en una instalación?;Conductor desnudo de vinculación directamente enterrado
+¿Cuál es el valor de tensión alterna nominal trifásica mencionada entre conductores de línea?;\(380\text{ Vca}\) (o \(400\text{ Vca}\))
+¿Qué componente de la instalación se ubica específicamente en la cabecera del tablero principal?;Aparato de maniobra y protección
+La Sección 770 busca reducir la cantidad de _____ que debe tomar el proyectista para simplificar el texto.;Decisiones
+¿Qué tipo de inspección se realiza para verificar que los materiales cumplen con la certificación de marca de seguridad?;Verificación de conformidad
+¿Qué información sobre los cables debe detallar la síntesis del proyecto?;Sus secciones
+¿Qué dato relativo a la superficie debe incluirse en el proyecto eléctrico?;Superficie total
+¿Qué parámetro eléctrico debe indicarse para cada circuito en el proyecto?;Corrientes de proyecto
+¿Cómo se denomina la barra donde se centraliza la conexión de tierra en una instalación?;Barra principal de tierra o barra equipotencial principal

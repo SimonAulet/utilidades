@@ -1,0 +1,30 @@
+¿Por qué el uso de un reloj dividido mediante un flip-flop se considera una práctica de diseño peligrosa en FPGAs?,Crea un nuevo dominio de reloj con una relación de fase desconocida respecto al reloj principal.
+"En lugar de crear relojes secundarios, ¿qué técnica se utiliza para que un circuito actúe solo cada $N$ ciclos manteniendo un único dominio de reloj?","Se utiliza una señal de habilitación o ""clock enable""."
+¿Qué recurso físico de la FPGA se consume innecesariamente al implementar relojes divididos en lugar de señales de habilitación?,Se consumen búferes de reloj globales ($BUFG$).
+¿Qué problema eléctrico ocurre al realizar una operación lógica AND entre el reloj y una señal de control para detenerlo?,"Se generan transitorios o ""glitches"" que el hardware puede interpretar erróneamente como flancos de reloj."
+¿Cuál es el rango de tiempo típico que tarda un interruptor mecánico en estabilizar su señal tras ser presionado?,Tarda desde unos pocos milisegundos hasta más de 100 ms.
+¿Cuál es la primera etapa obligatoria al procesar la señal de un botón físico para evitar fallos de metaestabilidad?,Pasar la señal por un sincronizador de dos flip-flops.
+"En un módulo de antirrebote (debouncer), ¿qué sucede cuando la señal de entrada discrepa del estado actual durante el tiempo definido por $STABLE\_CYCLES$?",El estado interno se actualiza al nuevo valor de la señal.
+"Un debouncer completo consta de tres etapas en orden: Sincronización, _____ y Detección de flancos.",Filtrado
+¿Por qué es incorrecto conectar un detector de flancos directamente a un botón físico sin un filtro previo?,Los rebotes mecánicos generarían múltiples pulsos falsos en lugar de un único evento de presión.
+¿Cómo logra una placa como la Nexys A7 controlar 8 dígitos de 7 segmentos usando solo 16 pines?,"Utiliza multiplexación por división de tiempo, encendiendo un solo dígito a la vez a alta velocidad."
+"Si los ánodos de un display de 7 segmentos son ""active low"", ¿qué valor de voltaje debe aplicarse para seleccionar un dígito?",Se debe aplicar un nivel lógico 0 ($0\text{ V}$).
+¿Cuál es la frecuencia de refresco mínima recomendada para que el ojo humano no perciba parpadeo en un display multiplexado?,Aproximadamente $50\text{ Hz}$.
+"En la implementación del módulo `seg7_mux`, ¿qué tipo de decodificador convierte el índice de selección en la señal del ánodo?","Un decodificador de uno activo o ""one-hot decoder""."
+¿Cuál es la ventaja de usar un contador en lugar de un registro de desplazamiento circular para el escaneo de ánodos?,El contador no requiere una inicialización específica tras la configuración para ser legal.
+"En Verilog, ¿cuál es la expresión lógica para generar una señal PWM comparando un contador de $N$ bits con un valor de ciclo de trabajo ($duty$)?",$pwm = (count < duty)$
+Término: Ciclo de trabajo (Duty Cycle),Definición: La fracción de un periodo de tiempo en la cual la señal digital se encuentra en estado alto.
+¿Por qué un LED con un ciclo de trabajo del $50\%$ no se percibe con la mitad del brillo de uno al $100\%$?,La percepción humana del brillo es logarítmica y no lineal respecto a la potencia aplicada.
+¿Qué componente de software o hardware se suele añadir a un controlador de display para compensar la percepción no lineal del brillo?,Una curva de corrección gamma.
+¿Qué efecto tiene sobre un motor DC una señal PWM cuya frecuencia es mucho más alta que el ancho de banda del motor?,Produce un movimiento suave al responder el motor al valor promedio de la tensión.
+"En la arquitectura Little-Endian de RISC-V, ¿qué byte de una palabra se almacena en la dirección de memoria más baja?",El byte menos significativo ($LSB$).
+"¿Qué condición debe cumplir una dirección de memoria para ser considerada ""word-aligned"" en RISC-V?",La dirección debe ser divisible por 4.
+¿Cómo trata la instrucción `lb` (load byte) los 24 bits superiores del registro de destino?,Los rellena mediante extensión de signo basándose en el bit 7 del byte cargado.
+¿Cuál es la diferencia principal entre las instrucciones de carga `lb` y `lbu`?,"`lb` realiza extensión de signo, mientras que `lbu` realiza extensión de ceros."
+"Dada la palabra $0x12345678$ almacenada en la dirección $0x100$ en un sistema Little-Endian, ¿qué valor contiene el byte en la dirección $0x100$?",$0x78$
+¿Por qué RISC-V no necesita una instrucción de almacenamiento de byte sin signo (`sbu`) similar a la de carga (`lbu`)?,Porque el almacenamiento solo escribe los 8 bits de datos sin necesidad de extenderlos en el destino.
+¿Qué sucede si se intenta realizar una operación de escritura en el registro $x0$ de un procesador RISC-V?,La operación se descarta silenciosamente y el registro mantiene su valor constante de 0.
+"En RISC-V, ¿cómo se puede realizar la copia del contenido del registro $x6$ al registro $x5$ usando solo la instrucción `add`?","$add\ x5, x6, x0$"
+¿Cómo se implementa un salto incondicional utilizando la instrucción de comparación `beq`?,"$beq\ x0, x0, label$"
+"¿Por qué un diseño que utiliza un registro de desplazamiento circular para el escaneo de ánodos requiere obligatoriamente un ""power-on reset""?","Porque posee un estado inicial específico (""seeded state"") que no puede recuperarse por sí solo si inicia incorrectamente."
+¿Qué limitación tiene la señal global de habilitación de escritura de la FPGA respecto a la sincronización de flip-flops en un diseño extenso?,Se libera de forma asíncrona y puede llegar a diferentes flip-flops en distintos flancos de reloj.

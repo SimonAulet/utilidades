@@ -1,0 +1,60 @@
+¿Cómo se define un sistema sin memoria (instantáneo)?;Es aquel cuya salida en cualquier momento depende únicamente de la entrada en ese mismo instante.
+"En el contexto de memoria de sistemas, ¿qué representa una resistencia eléctrica \(y(t) = R x(t)\)?";Un sistema sin memoria.
+Sistema con memoria: Definición.;Es aquel cuya salida en un tiempo determinado depende de valores de la entrada en tiempos distintos al actual.
+Proporcione un ejemplo de un sistema discreto con memoria mencionado en el texto.;El acumulador o sumador \(y[n] = \sum_{k = -\infty}^{n} x[k]\).
+Un sistema de retraso unitario \(y[n] = x[n-1]\) es un sistema de tipo _____.;Con memoria (o dinámico).
+¿Por qué un condensador se considera un sistema con memoria?;Porque su salida (voltaje) depende de la acumulación integral de la entrada (corriente) a lo largo del tiempo.
+¿Qué característica define a un sistema invertible?;Que a entradas distintas le corresponden siempre salidas distintas.
+¿Qué sistema resulta de la cascada de un sistema invertible con su sistema inverso?;"El sistema identidad, donde la salida final es igual a la entrada original."
+¿Cuál es el sistema inverso de un acumulador discreto?;El sistema de diferencia primera \(w[n] = y[n] - y[n-1]\).
+¿Por qué el sistema de elevación al cuadrado \(y(t) = x^2(t)\) no es invertible?;Porque no se puede determinar el signo de la entrada a partir de la salida (falta de unicidad).
+Defina un sistema causal.;Es aquel cuya salida en cualquier instante depende solo de los valores presentes y pasados de la entrada.
+¿Cuál es el término alternativo para describir un sistema causal?;No anticipativo.
+¿Qué relación existe entre los sistemas sin memoria y la causalidad?;Todos los sistemas sin memoria son causales.
+¿Es el sistema \(y[n] = x[n] - x[n+1]\) causal o no causal?;"No causal, porque depende de un valor futuro de la entrada (\(x[n+1]\))."
+"En el sistema \(y[n] = x[-n]\), ¿por qué no es causal para tiempos \(n < 0\)?";"Porque para \(n = -4\), la salida \(y[-4]\) depende de \(x[4]\), que es un valor futuro."
+¿Bajo qué condición se considera que un sistema es estable según el criterio BIBO?;"Si para cualquier entrada acotada, la salida resultante también está acotada."
+¿Qué sucede con la salida de un sistema inestable ante una entrada pequeña?;La respuesta del sistema crece sin límite o diverge.
+¿Es el acumulador discreto un sistema estable o inestable?;"Inestable, ya que una entrada constante como el escalón unitario produce una salida que crece linealmente hacia el infinito."
+Concepto: Invarianza en el tiempo.;Las propiedades del sistema no cambian con el tiempo; un desplazamiento en la entrada produce el mismo desplazamiento en la salida.
+"Si un sistema es invariante en el tiempo y la entrada \(x(t)\) produce \(y(t)\), ¿qué produce la entrada \(x(t - t_0)\)?";La salida \(y(t - t_0)\).
+Determine si \(y[n] = n x[n]\) es invariante en el tiempo.;Es variante en el tiempo porque la ganancia del sistema depende explícitamente de la variable temporal \(n\).
+¿Qué dos propiedades fundamentales definen la linealidad de un sistema?;Aditividad y homogeneidad (o escalamiento).
+Defina la propiedad de aditividad en sistemas lineales.;La respuesta a la suma de dos entradas es igual a la suma de las respuestas individuales de cada entrada.
+Defina la propiedad de homogeneidad en sistemas lineales.;La respuesta a una entrada escalada por una constante es igual a la respuesta original escalada por esa misma constante.
+¿Qué establece el principio de superposición?;Que la respuesta a una combinación lineal de señales es la misma combinación lineal de las respuestas individuales.
+"Si un sistema es lineal, ¿cuál debe ser la salida para una entrada que es cero para todo tiempo?";La salida debe ser cero para todo tiempo.
+¿Por qué el sistema \(y[n] = 2x[n] + 3\) no es lineal?;Porque no cumple con la propiedad de homogeneidad (una entrada nula no produce una salida nula).
+¿Qué es un sistema LTI?;Un sistema que posee simultáneamente las propiedades de linealidad e invarianza en el tiempo.
+"En sistemas LTI continuos, ¿cuál es la condición necesaria y suficiente de causalidad sobre la respuesta al impulso \(h(t)\)?";\(h(t) = 0\) para todo \(t < 0\).
+¿Cuándo se dice que un sistema LTI discreto es estable en términos de su respuesta al impulso \(h[n]\)?;Cuando su respuesta al impulso es absolutamente summable: \(\sum_{k=-\infty}^{\infty} |h[k]| < \infty\).
+Condición de estabilidad para sistemas LTI continuos basada en \(h(t)\).;La respuesta al impulso debe ser absolutamente integrable: \(\int_{-\infty}^{\infty} |h(t)| dt < \infty\).
+¿Qué tipo de sistema LTI tiene una respuesta al impulso de la forma \(h[n] = K \delta[n]\)?;Un sistema LTI sin memoria (o instantáneo).
+¿Cómo se obtiene la respuesta total de un sistema LTI a partir de sus componentes?;Es la suma de su respuesta a entrada cero y su respuesta a estado cero.
+"Para que un sistema descrito por una ecuación diferencial lineal sea LTI, ¿qué condición deben cumplir las condiciones auxiliares?";Deben ser iguales a cero (condición de reposo inicial).
+¿Qué propiedad de la convolución permite intercambiar el orden de dos sistemas LTI en cascada sin alterar la salida global?;La propiedad conmutativa.
+¿Cómo se comporta un sistema LTI ante una entrada exponencial compleja?;La salida es la misma exponencial compleja multiplicada por un factor de escala (autovalor).
+Un sistema que requiere 'mirar hacia el futuro' para calcular su salida actual se denomina _____.;No causal (o anticipativo).
+"En un sistema de interés compuesto, ¿por qué se considera BIBO inestable?";Porque el capital crece sin cota con el paso del tiempo incluso si el depósito inicial es una cantidad finita.
+¿Qué significa que un sistema sea 'incrementalmente lineal'?;"Es un sistema que responde linealmente a los cambios en la entrada, aunque puede tener una respuesta no nula a entrada cero."
+La respuesta al impulso \(\delta(t)\) de un sistema LTI causal debe ser nula para todo \(t\) _____.;Menor que cero (\(t < 0\)).
+¿Cómo se llama el sistema cuya salida es siempre igual a la entrada?;Sistema identidad.
+Propiedad: Un desplazamiento temporal en la entrada de un sistema _____ resulta en el mismo desplazamiento en la salida.;Invariante en el tiempo.
+El uso de datos pre-grabados permite la implementación de sistemas que son superficialmente _____.;No causales.
+¿Qué propiedad se pierde en el sistema \(y[n] = Re\{x[n]\}\) cuando se escala por una constante imaginaria?;La homogeneidad.
+¿Cómo se define la respuesta al escalón \(s[n]\) de un sistema LTI?;Es la salida del sistema cuando la entrada es el escalón unitario \(u[n]\).
+¿Qué propiedad de la convolución se ilustra con la conexión en paralelo de dos sistemas LTI?;La propiedad distributiva.
+"En una conexión en cascada de dos sistemas LTI con respuestas \(h_1\) y \(h_2\), ¿cuál es la respuesta al impulso global?";La convolución de las respuestas individuales: \(h_1[n] * h_2[n]\).
+¿Qué sucede con la estabilidad de un sistema si sus autovalores tienen partes reales positivas?;El sistema es inestable porque la respuesta crecerá exponencialmente.
+Un sistema cuya salida depende de valores futuros se denomina anticausal si depende _____ de dichos valores.;Exclusivamente.
+La operación de integración en tiempo continuo es el proceso inverso de la _____.;Diferenciación.
+La relación \(y[n] = y[n-1] + x[n]\) es una forma recursiva de describir un _____.;Acumulador.
+¿Bajo qué circunstancia un sistema de promedio móvil (\(M > 0\)) es no causal?;Cuando incluye valores de la entrada con índices mayores al actual (\(x[n+k]\) con \(k > 0\)).
+"En el sistema \(y(t) = x(t/2)\), ¿por qué es variante en el tiempo?";"Porque el factor de escala en la variable independiente estira la señal, haciendo que el retraso en la salida no coincida con el retraso de la entrada."
+¿Es posible que un sistema sea lineal pero no invariante en el tiempo?;Sí (ejemplo: \(y[n] = n x[n]\)).
+¿Es posible que un sistema sea invariante en el tiempo pero no lineal?;Sí (ejemplo: \(y(t) = \sin[x(t)]\)).
+¿Qué representa el símbolo \(*\) en la expresión \(y(t) = x(t) * h(t)\)?;La operación de convolución.
+¿Por qué un sistema de amplificación ideal \(y(t) = A x(t)\) es sin memoria?;Porque la salida en \(t\) depende solo de la entrada multiplicada por \(A\) en ese mismo instante \(t\).
+¿Qué condición de sumabilidad define la estabilidad de un sistema LTI discreto?;La suma de los valores absolutos de su respuesta al impulso debe ser finita.
+"En el análisis de sistemas, ¿qué significa 'BIBO'?";Bounded-Input Bounded-Output (Entrada Acotada - Salida Acotada).
+¿Cómo se llama el sistema cuya respuesta al impulso es \(\delta[n]\)?;Sistema identidad discreto.

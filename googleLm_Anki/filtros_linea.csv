@@ -1,0 +1,36 @@
+¿Cuál es el propósito fundamental de una red de estabilización de impedancia de línea (LISN)?,Proveer una impedancia constante y evitar que el ruido externo contamine la medición de emisiones conducidas.
+"En el contexto de filtros de línea, ¿entre qué conductores se conecta un 'Capacitor X'?",Se conecta entre las líneas de alimentación (fase y neutro).
+"En el contexto de filtros de línea, ¿entre qué puntos se conecta un 'Capacitor Y'?",Se conecta entre una línea de alimentación y el conductor de tierra.
+¿Por qué existe un límite de seguridad estricto para el valor de capacidad de los capacitores Y?,Para limitar la corriente de fuga y evitar riesgos de choque eléctrico al usuario.
+¿Qué elementos de un filtro de línea estándar forman la sección de filtrado de modo común?,Los capacitores Y ($C_{1}$ y $C_{2}$) y el choque de modo común ($L_{1}$).
+¿Qué elementos de un filtro de línea estándar forman la sección de filtrado de modo diferencial?,El capacitor X ($C_{3}$) y la inductancia de fuga del choque de modo común.
+"Para maximizar la atenuación de un filtro, ¿qué tipo de elemento debe enfrentar a una fuente de baja impedancia?",Debe enfrentar un elemento de alta impedancia (en serie).
+"Para maximizar la atenuación de un filtro, ¿qué tipo de elemento debe enfrentar a una carga de alta impedancia?",Debe enfrentar un elemento de baja impedancia (en derivación/shunt).
+¿Cómo se comporta una fuente de alimentación ruidosa como fuente de modo común respecto a su impedancia?,Se comporta como una fuente de alta impedancia.
+¿Qué impedancia presenta típicamente una LISN para el ruido de modo común?,Presenta una impedancia baja de aproximadamente $25 \Omega$.
+¿Por qué un choque de modo común no afecta idealmente a la señal de modo diferencial?,"Porque las corrientes de modo diferencial circulan en sentidos opuestos, cancelando el flujo magnético en el núcleo."
+¿Cuál es el rango típico de valores para un capacitor X en filtros de línea?,"Se encuentra típicamente entre $0,1 \mu F$ y $2 \mu F$."
+¿A qué se debe la aparición de la inductancia de modo diferencial en un choque de modo común real?,Se debe a la inductancia de fuga resultante de un acoplamiento imperfecto entre los devanados.
+"En un filtro de línea, ¿dónde debe ubicarse el elemento de baja impedancia ($C_{3}$) para maximizar la atenuación diferencial?",Debe ubicarse del lado de la carga de alta impedancia (LISN).
+¿Cuál es el rango típico de la inductancia de fuga en relación con la inductancia nominal del choque?,"Representa entre el $0,5 \%$ y el $5 \%$ del valor nominal."
+"Si se requiere mayor atenuación de modo diferencial, ¿qué componente adicional se suele agregar en serie?",Se agregan inductores de modo diferencial con valores de algunos cientos de $\mu H$.
+¿Cuál es la ubicación física ideal para montar un filtro de línea dentro de un equipo?,Lo más cerca posible del punto de entrada de los cables de alimentación.
+¿Cómo afecta una conexión a tierra de alta inductancia al desempeño de los capacitores Y?,Degrada el desempeño del filtro al aumentar la impedancia del camino de retorno a tierra.
+¿Por qué los filtros integrados al conector de AC son una excelente opción de diseño?,Porque aseguran el montaje en la entrada y ofrecen una conexión a tierra de baja inductancia.
+¿Qué fenómeno puede ocurrir si el filtro se monta cerca de una fuente de alimentación ruidosa?,Puede ocurrir un acoplamiento capacitivo que 'puentea' el filtro y reduce su efectividad.
+Las emisiones conducidas de modo diferencial por encima de $500 kHz$ son proporcionales a la _____ del capacitor del filtro.,Inductancia Serie Equivalente (ESL)
+Las emisiones conducidas de modo diferencial por debajo de $500 kHz$ dependen principalmente de la _____ del capacitor del filtro.,Resistencia Serie Equivalente (ESR)
+¿Qué efecto tiene el aumento de la frecuencia de conmutación de una fuente sobre las emisiones conducidas?,Aumenta proporcionalmente tanto las emisiones de modo común como las de modo diferencial.
+¿Cuál es la función de una ferrita utilizada como choque de modo común en altas frecuencias?,Proveer una alta impedancia serie para bloquear corrientes de ruido sin introducir caídas de tensión significativas en DC.
+¿Cómo se define un sistema balanceado en términos de impedancias?,Es aquel donde las impedancias de la fuente y de la carga son iguales para ambos conductores respecto a tierra.
+"En un sistema perfectamente balanceado, ¿cuál es el valor teórico de la tensión de ruido en la carga si el ruido es de modo común puro?",El valor es cero ($V_{L} = 0$).
+¿Qué parámetro mide la capacidad de un sistema balanceado para rechazar el ruido de modo común?,La Relación de Rechazo de Modo Común (CMRR).
+"Para que un filtro de elemento serie sea efectivo, su impedancia debe ser mayor que _____.",La suma de las impedancias de la fuente y de la carga.
+"Para que un filtro de elemento en derivación sea efectivo, su impedancia debe ser menor que _____.",El paralelo de las impedancias de la fuente y de la carga.
+"¿Qué configuración de filtro (L, T o $\pi$) es preferible cuando tanto la fuente como la carga son de baja impedancia?",Una configuración tipo T (dos elementos serie y uno en derivación).
+"¿Qué configuración de filtro (L, T o $\pi$) es preferible cuando tanto la fuente como la carga son de alta impedancia?",Una configuración tipo $\pi$ (dos elementos en derivación y uno en serie).
+¿Qué ocurre con la efectividad de un filtro pasabajos si el elemento serie se vuelve capacitivo a altas frecuencias?,El filtro pierde su capacidad de bloqueo y puede transformarse en un filtro pasaltos.
+¿Cuál es el límite típico de corriente de fuga permitido por las regulaciones de seguridad?,"Varía entre $0,5 mA$ y $5 mA$ dependiendo de la aplicación y la norma."
+¿Por qué el valor del capacitor X no está limitado por requerimientos de corriente de fuga?,Porque no tiene una conexión directa al conductor de tierra.
+Concepto: Inductancia de fuga en choques de modo común.,"Es la inductancia parásita que actúa en modo diferencial, útil para filtrar ruido entre líneas."
+¿Cómo afecta el layout o diseño físico de un filtro a su frecuencia de resonancia?,Determina las inductancias y capacidades parásitas que limitan el rango de operación efectiva del filtro.

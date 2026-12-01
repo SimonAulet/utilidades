@@ -1,0 +1,35 @@
+¿Cuál es la condición matemática básica para que una señal continua $x(t)$ sea periódica con periodo $T$?,$x(t) = x(t + T)$ para todos los valores de $t$.
+¿Cómo se define el periodo fundamental $T_0$ de una señal continua periódica?,Es el menor valor positivo $T$ para el cual se cumple la condición de periodicidad.
+¿Cuál es la fórmula para calcular el periodo fundamental $T_0$ de la señal continua $x(t) = \cos(\omega_0 t + \phi)$?,$T_0 = \frac{2\pi}{|\omega_0|}$.
+¿Cuál es la condición para que una señal discreta $x[n]$ sea periódica con periodo $N$?,"$x[n] = x[n + N]$ para todo entero $n$, donde $N$ debe ser un entero positivo."
+¿Bajo qué condición específica es periódica una exponencial compleja discreta $e^{j\omega_0 n}$?,Es periódica únicamente si $\frac{\omega_0}{2\pi}$ es un número racional.
+"Si $\frac{\omega_0}{2\pi} = \frac{m}{N}$ en su forma irreducible, ¿cuál es el periodo fundamental de $e^{j\omega_0 n}$?",El periodo fundamental es el denominador $N$.
+"En tiempo discreto, ¿qué relación existe entre las señales de frecuencia $\omega_0$ y $\omega_0 + 2\pi$?",Son señales idénticas debido a que $e^{j(\omega_0 + 2\pi)n} = e^{j\omega_0 n} e^{j2\pi n} = e^{j\omega_0 n}$.
+¿En qué valor de frecuencia $\omega_0$ presenta una señal discreta su máxima tasa de oscilación?,En $\omega_0 = \pi$ (o cualquier múltiplo impar de $\pi$).
+¿Qué sucede con la tasa de oscilación de una exponencial discreta al aumentar $\omega_0$ desde $\pi$ hasta $2\pi$?,La tasa de oscilación disminuye conforme se acerca a $2\pi$.
+¿Bajo qué condición la suma de dos señales continuas periódicas con periodos $T_1$ y $T_2$ es también periódica?,Cuando la razón entre sus periodos $\frac{T_1}{T_2}$ es un número racional.
+¿Cuál es el periodo fundamental de la suma de dos señales periódicas si la razón de sus periodos es racional?,Es el mínimo común múltiplo (MCM) de sus periodos fundamentales.
+¿Por qué la suma de dos señales discretas periódicas es siempre periódica?,Porque la razón de sus periodos $N_1$ y $N_2$ siempre será un número racional al ser ambos enteros.
+"Si se muestrea una señal continua $e^{j\omega_0 t}$ con un periodo $T$, ¿qué condición debe cumplir $\frac{T}{T_0}$ para que la señal discreta resultante sea periódica?",La razón $\frac{T}{T_0}$ debe ser un número racional.
+¿Por qué no está definido el periodo fundamental para una señal constante?,Porque la condición de periodicidad se cumple para cualquier valor de $T > 0$ y no existe un mínimo positivo.
+"En tiempo continuo, si se duplica la frecuencia angular $\omega_0$, ¿qué ocurre con el periodo fundamental $T_0$?",El periodo fundamental $T_0$ se reduce a la mitad.
+¿Qué rango de frecuencias es suficiente para caracterizar todas las exponenciales complejas discretas distintas?,"Cualquier intervalo de longitud $2\pi$, usualmente $[0, 2\pi)$ o $(-\pi, \pi]$."
+¿Cómo se define la frecuencia fundamental de una señal discreta periódica con periodo $N$?,Se define como $\omega_0 = \frac{2\pi}{N}$.
+"Para una señal discreta periódica, ¿qué representa el índice $k$ en el conjunto de señales armónicas $\phi_k[n] = e^{jk(2\pi/N)n}$?",Representa el número armónico de la señal.
+¿Cuántas señales armónicamente relacionadas y distintas existen para una señal discreta con periodo fundamental $N$?,Existen exactamente $N$ señales distintas.
+¿Qué propiedad trigonométrica permite descomponer $\cos(A + B)$ para analizar la fase en $t = 0$?,$\cos(A+B) = \cos(A)\cos(B) - \sin(A)\sin(B)$.
+¿Cuál es la frecuencia cíclica fundamental $f_0$ de una señal con periodo fundamental $T_0$?,$f_0 = \frac{1}{T_0}$.
+"Si $x[n] = \cos(3.5\pi n + \pi/3)$, ¿cuál es su periodo fundamental $N$?",$N = 4$ (obtenido de $\frac{3.5\pi}{2\pi} = \frac{7}{4}$).
+¿Por qué las señales $x[n] = \cos(3.5\pi n + \pi/3)$ y $y[n] = \cos(1.5\pi n + \pi/3)$ son iguales?,Porque sus frecuencias difieren en un múltiplo entero de $2\pi$ ($3.5\pi - 1.5\pi = 2\pi$).
+"En el contexto de señales periódicas de energía, ¿cuál es la energía total de una señal periódica sobre un tiempo infinito?",La energía total es infinita.
+¿Qué implica que una señal discreta tenga una frecuencia $\omega_0$ que no es múltiplo racional de $\pi$?,Implica que la señal es aperiódica.
+¿Cuál es el periodo fundamental de la señal $x(t) = \cos(\frac{\pi}{3}t + \frac{\pi}{4})$?,$T_0 = 6$.
+"Si una señal discreta es periódica con periodo $N$, ¿es también periódica con periodo $2N$?","Sí, cualquier múltiplo entero de $N$ es también un periodo de la señal."
+"En señales continuas, ¿qué efecto tiene un cambio de fase $\phi$ en el periodo fundamental de una sinusoide?",Ninguno; el periodo fundamental depende únicamente de la frecuencia angular $\omega_0$.
+¿Bajo qué condición el periodo fundamental de $x[n] = e^{j\omega_0 n}$ es igual a $\frac{2\pi}{\omega_0}$?,Solo cuando $\frac{2\pi}{\omega_0}$ resulta ser un número entero.
+¿Qué relación hay entre el desplazamiento temporal $n_0$ y la fase $\theta$ en la señal $A \cos(\omega_0 n + \theta)$?,Un desplazamiento de $n_0$ muestras equivale a un cambio de fase de $\omega_0 n_0$ radianes.
+Concepto: Frecuencia Radian Fundamental,"Definición: Es la rapidez de oscilación expresada en radianes por unidad de tiempo, denotada como $\omega_0 = 2\pi f_0$."
+¿Cuál es el periodo fundamental de un tren de impulsos discreto definido por $\sum_{k=-\infty}^{\infty} \delta[n - 4k]$?,$N = 4$.
+"Si $x(t)$ tiene periodo $T_1 = 2$ y $y(t)$ tiene periodo $T_2 = 3$, ¿cuál es el periodo de $x(t) + y(t)$?",$T_0 = 6$ (MCM de 2 y 3).
+¿Qué sucede con la periodicidad de $e^{j \omega_0 n}$ si $\omega_0 = 2$?,La señal es aperiódica porque $\frac{2}{2\pi} = \frac{1}{\pi}$ es irracional.
+"En tiempo discreto, ¿las señales $\cos(\omega_0 n)$ y $\cos(-\omega_0 n)$ son periódicas bajo las mismas condiciones?","Sí, ambas requieren que $\frac{\omega_0}{2\pi}$ sea un número racional."
